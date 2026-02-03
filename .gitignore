@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# production
+/dist
+
+# local env files
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# editor directories and files
+.vscode/
+.idea/
+.DS_Store
+
+# build
+.vite
+
+# tests
+coverage/
+
+# lockfiles (keep pnpm lockfile if you prefer; uncomment to ignore)
+# pnpm-lock.yaml

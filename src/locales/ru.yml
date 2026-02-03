@@ -1,0 +1,44 @@
+header:
+  title: "Учётные записи"
+  logoText: "SaaSoft"
+  logoAlt: "Логотип SaaSoft"
+add:
+  button: "Добавить"
+hint: "Для указания нескольких меток для одной пары логин/пароль используйте разделитель ;"
+empty: "Пусто — нажмите + для добавления"
+columns:
+  labels: "Метки"
+  type: "Тип записи"
+  login: "Логин"
+  password: "Пароль"
+placeholders:
+  labels: "Метки (через ;)"
+  login: "Логин"
+  password: "Пароль"
+aria:
+  add: "Добавить"
+  delete: "Удалить"
+  close: "Закрыть"
+notifications:
+  added: "Учётная запись добавлена"
+  saved: "Учётная запись сохранена"
+  deleted: "Учётная запись удалена"
+theme:
+  light: "Светлая"
+  dark: "Тёмная"
+  toggle: "Переключить тему"
+lang:
+  toggle: "Переключить язык"
+types:
+  local: "Локальная"
+  ldap: "LDAP"
+errors:
+  labelTooLong: "Метка должна быть не длиннее 50 символов"
+  loginRequired: "Логин обязателен"
+  loginMax: "Логин не более 100 символов"
+  passwordRequired: "Пароль обязателен для локальной учетной записи"
+  passwordMax: "Пароль не более 100 символов"
+footer:
+  devText: "Разработано: Алексей Чернов"
+  avatarAlt: "Аватар Алексея Чернова"
+na: "—"
